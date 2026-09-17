@@ -1,3 +1,4 @@
 // Foco em Bloco — esqueleto de simulação.
 module.exports.descricao = "Bloqueia distração pelo padrão de uso, não por lista fixa de site proibido.";
 // 2026-09-16T12:58:00Z manutencao
+// 2026-09-17T09:07:00Z manutencao
