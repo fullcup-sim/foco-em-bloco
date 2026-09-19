@@ -4,3 +4,4 @@ module.exports.descricao = "Bloqueia distração pelo padrão de uso, não por l
 // 2026-09-17T09:07:00Z manutencao
 // 2026-09-18T09:32:00Z manutencao
 // 2026-09-19T09:23:00Z manutencao
+// 2026-09-19T12:19:00Z manutencao
